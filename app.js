@@ -121,10 +121,6 @@ function renderHero() {
   $("resumeBtn").disabled = !next;
 
   $("lede").textContent = `${total} problems, in order. One step at a time.`;
-  $("levelText").innerHTML = ["Easy", "Medium", "Hard"].map((lv) => {
-    const list = ALL.filter((e) => e.problem.level === lv);
-    return list.length ? `<span class="lv-chip ${lv}">${lv} <b>${doneIn(list)}/${list.length}</b></span>` : "";
-  }).join("");
 
   $("summaryText").innerHTML =
     `<strong>${done}</strong> of ${total} solved` +

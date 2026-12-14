@@ -438,11 +438,3 @@ select {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
-
-/* Per-level progress chips under the summary */
-.levels { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 6px 0 0; font-size: 13px; color: var(--muted); }
-.lv-chip b { color: var(--text); font-weight: 700; font-variant-numeric: tabular-nums; }
-.lv-chip.Easy { --c: var(--lv-easy); }
-.lv-chip.Medium { --c: var(--lv-medium); }
-.lv-chip.Hard { --c: var(--lv-hard); }
-.lv-chip::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--c); margin-right: 6px; }

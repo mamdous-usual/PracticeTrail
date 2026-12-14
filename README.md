@@ -1,12 +1,12 @@
-# PracticePath
+# PracticeTrail
 
 75 coding problems, in order, with a tracker to tick them off.
 
-Live site: [practicepath.vercel.app](https://practicepath.vercel.app)
+Live site: [Practicetrail.vercel.app](https://Practicetrail.vercel.app)
 
 ## What is it?
 
-PracticePath is a short, hand-picked problem list with a built-in tracker. Instead of scrolling through thousands of problems and wondering what to do next, you get one ordered path. Each problem teaches a specific pattern, and the list moves from easy to harder as you go.
+PracticeTrail is a short, hand-picked problem list with a built-in tracker. Instead of scrolling through thousands of problems and wondering what to do next, you get one ordered path. Each problem teaches a specific pattern, and the list moves from easy to harder as you go.
 
 It works for beginners starting with the fundamentals, for interview prep on the core patterns, and for revising the problems you got stuck on.
 
@@ -17,7 +17,7 @@ It works for beginners starting with the fundamentals, for interview prep on the
 | 1. Basic programming | 15 | Operators, conditionals, loops, arrays and strings, number logic |
 | 2. Data structures and algorithms | 60 | Arrays, strings, two pointers, sliding window, binary search, stack, linked list, trees, graphs, backtracking, dynamic programming, heap, matrix, bit manipulation |
 
-37 are Easy, 37 are Medium and 1 is Hard. Every problem shows the pattern it teaches, and most topics have a short "Read first" link for a refresher. Problems open on LeetCode, with a couple on GeeksforGeeks.
+Every problem shows the pattern it teaches, and most topics have a short "Read first" link for a refresher. Problems open on LeetCode, with a couple on GeeksforGeeks.
 
 ## How to use it
 
