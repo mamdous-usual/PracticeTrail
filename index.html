@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PracticePath: 75 coding problems, in order</title>
+  <meta name="description" content="A hand-picked path of 75 coding problems, from basic programming to data structures and algorithms. Tick them off and track your progress.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <noscript><p style="padding:24px;color:#c9d1d9">PracticePath needs JavaScript to show your problem list.</p></noscript>
+  <a class="skip" href="#main">Skip to problems</a>
+
+  <div class="shell">
+
+    <!-- ===== Roadmap rail (desktop) ===== -->
+    <aside class="rail" aria-label="Roadmap">
+      <a class="brand" href="#top">
+        <img src="favicon.svg" alt="" width="28" height="28">
+        <span>PracticePath</span>
+      </a>
+      <nav id="railNav"></nav>
+    </aside>
+
+    <div class="page" id="top">
+
+      <!-- ===== Hero ===== -->
+      <header class="hero">
+        <div class="hero-row">
+          <div>
+            <h1>PracticePath</h1>
+            <p class="lede" id="lede">75 problems, in order. One step at a time.</p>
+          </div>
+          <div class="tools">
+            <details class="menu">
+              <summary class="btn" aria-label="Backup and reset">
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="5" cy="12" r="1.8" fill="currentColor"/><circle cx="12" cy="12" r="1.8" fill="currentColor"/><circle cx="19" cy="12" r="1.8" fill="currentColor"/></svg>
+                <span>Backup</span>
+              </summary>
+              <div class="menu-pop">
+                <button type="button" id="exportBtn">Export progress</button>
+                <button type="button" id="importBtn">Import progress</button>
+                <button type="button" id="resetBtn" class="danger">Reset all ticks</button>
+              </div>
+            </details>
+            <input id="importFile" type="file" accept=".json,application/json" hidden>
+          </div>
+        </div>
+
+        <div class="resume">
+          <button class="btn primary" id="resumeBtn" type="button"></button>
+          <div><p class="summary" id="summaryText"></p><p class="levels" id="levelText"></p></div>
+        </div>
+
+        <div class="strip" id="strip" aria-hidden="true"></div>
+
+        <div class="parts" id="partCards"></div>
+      </header>
+
+      <!-- ===== Filters ===== -->
+      <div class="toolbar" role="search">
+        <label class="search">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input id="searchInput" type="search" placeholder="Search by problem, concept or platform" aria-label="Search problems">
+          <kbd aria-hidden="true">/</kbd>
+        </label>
+        <select id="jumpSelect" class="jump" aria-label="Jump to topic"></select>
+        <select id="levelFilter" aria-label="Filter by level">
+          <option value="All">All levels</option>
+          <option>Easy</option>
+          <option>Medium</option>
+          <option>Hard</option>
+        </select>
+        <select id="statusFilter" aria-label="Filter by status">
+          <option value="All">Any status</option>
+          <option value="Todo">Not solved</option>
+          <option value="Done">Solved</option>
+          <option value="Revise">To revise</option>
+        </select>
+        <div class="seg" role="group" aria-label="Topics">
+          <button class="btn" type="button" id="expandBtn">Expand all</button>
+          <button class="btn" type="button" id="collapseBtn">Collapse all</button>
+        </div>
+      </div>
+
+      <main id="main">
+        <div id="content"></div>
+      </main>
+
+      <footer class="foot">
+        <span id="visibleCount"></span>
+        <span>Progress, notes and revision stars are saved in this browser on this device. Use Backup to move them.</span>
+      </footer>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- data.js = every part, topic, problem and link (edit this one) -->
+  <script src="data.js"></script>
+  <!-- app.js = the tracker logic -->
+  <script src="app.js"></script>
+</body>
+</html>
